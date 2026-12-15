@@ -1,16 +1,21 @@
-## Hi there 👋
+# David Gallacher
 
-<!--
-**gabnash/gabnash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work with data, from designing the systems that collect it to investigating what the figures actually mean. My background is in business intelligence, data architecture and commercial analysis at British Airways. I began my career as an ACP/TPF systems programmer and have also worked as a project manager and an ISO 9000 internal auditor.
 
-Here are some ideas to get you started:
+## Current projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Investment Screening Suite
+
+I’m building a Python and PostgreSQL system to compare companies using historical financial data. It retrieves and validates the data, calculates financial ratios and ranks companies against several sets of screening criteria.
+
+One question I want to answer is how a company came to appear on a shortlist. The system keeps a research register so I can revisit earlier results and compare them with what happened next.
+
+### Josephus Analysis Suite
+
+Imagine a circle of people. Count round the circle, removing every third person until only one remains. What happens to the identity of the survivor if you change the counting interval?
+
+I’m collaborating with two mathematicians on this problem. I’ve developed a Python library to explore which intervals lead to each survivor and to test conjectures using exact, reproducible calculations.
+
+## Working together
+
+I’m based in Southport and interested in part-time, contract or project work in North West England. I particularly enjoy working with colleagues who know a business well and want to answer a question their existing reports can’t resolve.
