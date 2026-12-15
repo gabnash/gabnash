@@ -10,6 +10,8 @@ I’m building a Python and PostgreSQL system to compare companies using histori
 
 One question I want to answer is how a company came to appear on a shortlist. The system keeps a research register so I can revisit earlier results and compare them with what happened next.
 
+[Explore the data model, migration checks and runnable Python example](https://github.com/gabnash/investment-screening-showcase)
+
 ### Josephus Analysis Suite
 
 Imagine a circle of people. Count round the circle, removing every third person until only one remains. What happens to the identity of the survivor if you change the counting interval?
