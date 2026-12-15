@@ -16,6 +16,10 @@ Imagine a circle of people. Count round the circle, removing every third person 
 
 I’m collaborating with two mathematicians on this problem. I’ve developed a Python library to explore which intervals lead to each survivor and to test conjectures using exact, reproducible calculations.
 
+One question I’ve investigated is how far you have to increase the counting interval, starting at one, before every position in the circle has been the survivor at least once. I contributed the resulting sequence, [A396910](https://oeis.org/A396910), to the Online Encyclopedia of Integer Sequences (OEIS).
+
+**ORCID:** [0009-0003-3564-8915](https://orcid.org/0009-0003-3564-8915)
+
 ## Working together
 
 I’m based in Southport and interested in part-time, contract or project work in North West England. I particularly enjoy working with colleagues who know a business well and want to answer a question their existing reports can’t resolve.
